@@ -67,7 +67,7 @@
   .btn.ghost{border:1px solid var(--line);background:rgba(255,255,255,.04)}
   .btn.ghost:hover{border-color:var(--purple)}
 
-  .stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:880px;margin:0 auto}
+  .stat-row{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:520px;margin:0 auto}
   .glass{background:linear-gradient(160deg,rgba(168,85,247,.22),rgba(18,15,51,.75) 55%);border:1px solid var(--line);border-radius:20px;backdrop-filter:blur(6px)}
   .stat{padding:24px 14px;text-align:center}
   .stat b{display:block;font-size:1.9rem;font-weight:600;color:#fff}
@@ -186,7 +186,9 @@
   button.btn.white{color:#1a0f3d}
 
   /* ===== CERTIFICATIONS ===== */
-  .certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+  .certs{max-width:520px;margin:0 auto}
+  .certs .shot{height:auto;aspect-ratio:1/1.41;background:#fff;padding:0}
+  .certs .shot img{object-fit:contain}
   footer{text-align:center;padding:30px 0;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);margin-top:70px}
 
   /* ===== LIGHTBOX ===== */
@@ -199,7 +201,7 @@
 
   @media(max-width:820px){
     .about-box,.ai{grid-template-columns:1fr}
-    .stat-row{grid-template-columns:repeat(2,1fr)}
+    .stat-row{grid-template-columns:repeat(2,1fr);gap:10px}
     .menu-btn{display:block}
     .links{display:none;position:absolute;top:72px;left:20px;right:20px;flex-direction:column;border-radius:20px;background:rgba(10,8,36,.97);padding:10px}
     .links.open{display:flex}
@@ -229,18 +231,16 @@
   <div class="container">
     <span class="badge">🟣 Open to Data Analyst opportunities</span>
         <h1>Turning Raw Data into<br><span class="ai-chip">Smart Decisions</span></h1>
-    <p class="lead">Hi, I'm <b>Gaayatrii</b>, an aspiring Data Analyst with a business background and hands-on experience in building dashboards and analysing data using Power BI, Python, Tableau, and Excel. Currently expanding my skills in SQL.</p>
+    <p class="lead">Hi, I'm <b>Gaayatrii</b>, an aspiring Data Analyst with a business background and hands-on experience in building dashboards and analysing data using Power BI, Python, Tableau, Excel, and SQL.</p>
     <div class="btns">
       <a href="#projects" class="btn primary">View My Projects</a>
-      <a href="resume.pdf" class="btn white">📄 Download Resume</a>
+      <a href="resume.pdf" download="TV_Gaayatrii_Data_Analyst_Resume.pdf" class="btn white">📄 Download Resume</a>
       <a href="#contact" class="btn ghost">Contact Me</a>
     </div>
 
     <div class="stat-row">
-      <div class="glass stat"><div class="dot">📊</div><b>4</b><span>Tools completed</span></div>
+      <div class="glass stat"><div class="dot">📊</div><b>5</b><span>Tools completed</span></div>
       <div class="glass stat"><div class="dot">🚀</div><b>4</b><span>Projects built</span></div>
-      <div class="glass stat"><div class="dot">🗄️</div><b>SQL</b><span>Learning now</span></div>
-      <div class="glass stat"><div class="dot">🤖</div><b>AI</b><span>Learning now</span></div>
     </div>
   </div>
 </header>
@@ -259,7 +259,7 @@
     <div class="glass about-box">
   <div>
         <p>My journey into Data Analytics builds on my previous experience in Business Development, where I developed an understanding of business processes, customer needs, and business goals.</p>
-        <p>I'm now focused on transforming raw data into meaningful insights through data cleaning, exploratory data analysis, identifying patterns, and creating interactive dashboards using Power BI, Python, Tableau, and Excel. I'm also currently learning SQL to strengthen my data querying and analysis skills.</p>
+        <p>I'm now focused on transforming raw data into meaningful insights through data cleaning, exploratory data analysis, identifying patterns, and creating interactive dashboards using Power BI, Python, Tableau, Excel, and SQL.</p>
         <p>I use AI tools as part of my learning and development workflow to understand concepts, debug code, and explore more efficient ways to approach analytical tasks.</p>
         <p>I'm looking forward to applying my analytical skills and business understanding to real-world challenges and growing as a Data Analyst.</p>
       </div>
@@ -287,10 +287,8 @@
         <p>Charts, calculated fields, filters, dashboards and stories.</p><div class="bar"><i data-w="100"></i></div></div>
       <div class="glass skill"><div class="skill-top"><div class="ico">📗</div><h3>Excel</h3><span class="tag done">Completed</span></div>
         <p>Formulas, Pivot Tables, charts, data cleaning, dashboards.</p><div class="bar"><i data-w="100"></i></div></div>
-      <div class="glass skill"><div class="skill-top"><div class="ico">🗄️</div><h3>SQL</h3><span class="tag prog">In progress</span></div>
-        <p>MySQL: JOINs, GROUP BY, CTEs, window functions (LAG, RANK), views and stored procedures. Built a full SQL case-file project (learning more).</p><div class="bar warn"><i data-w="65"></i></div></div>
-      <div class="glass skill"><div class="skill-top"><div class="ico">🤖</div><h3>AI-Assisted Coding</h3><span class="tag prog">In progress</span></div>
-        <p>Learning to use AI tools to write, debug and understand code faster.</p><div class="bar warn"><i data-w="35"></i></div></div>
+      <div class="glass skill"><div class="skill-top"><div class="ico">🗄️</div><h3>SQL</h3><span class="tag done">Completed</span></div>
+        <p>MySQL: JOINs, GROUP BY, CTEs, window functions (LAG, RANK), views and stored procedures. Built a full SQL case-file project.</p><div class="bar"><i data-w="100"></i></div></div>
 
     </div>
   </div>
@@ -473,19 +471,6 @@
   </div>
 </section>
 
-<!-- AI -->
-<section id="ai" style="padding-top:0">
-  <div class="container reveal">
-    <div class="glass ai">
-      <div class="big">🤖</div>
-      <div>
-        <h2>AI-Assisted <span>Coding</span></h2>
-        <p>I am learning to use AI tools to understand concepts, debug Python and SQL errors, and speed up repeated tasks. I always read and understand the code before using it in my projects.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- EXPERIENCE -->
 <section id="education" style="background:var(--bg2)">
   <div class="container reveal">
@@ -524,8 +509,7 @@
 
     <h3 class="subhead second">🎓 Education &amp; Training</h3>
     <div class="timeline">
-      <div class="t-item now"><h4>SQL and AI-Assisted Coding</h4><span>In progress</span></div>
-      <div class="t-item"><h4>Data Analyst Course</h4><span>Completed: Power BI, Python, Tableau, Excel</span></div>
+      <div class="t-item"><h4>Data Analyst Course</h4><span>Completed: Power BI, Python, Tableau, Excel, SQL</span></div>
       <div class="t-item"><h4>B.Com, Information System Management</h4><span>Justice Basheer Ahmed Sayeed College · 2020 – 2023</span></div>
     </div>
   </div>
@@ -534,34 +518,16 @@
 <!-- CERTIFICATIONS -->
 <section id="certifications">
   <div class="container reveal">
-    <h2 class="title">My <span>Certifications</span></h2>
-    <p class="sub">Courses I have completed and am learning</p>
+    <h2 class="title">My <span>Certification</span></h2>
+    <p class="sub">Click the certificate to see it bigger</p>
     <div class="certs">
 
       <article class="glass project">
-        <div class="shot" style="cursor:default">🚧 Certificate coming soon</div>
+        <div class="shot"><img src="images/certificate.png" alt="FITA Academy certificate: Master Program in AI-Driven Data Analytics"></div>
         <div class="pbody">
-          <h3>Data Analyst Course</h3>
-          <p>Power BI, Python, Tableau and Excel.</p>
+          <h3>Master Program in AI-Driven Data Analytics</h3>
+          <p>FITA Academy, T Nagar, Chennai · 90 hours · December 2026</p>
           <div class="chips"><span class="chip">Completed</span></div>
-        </div>
-      </article>
-
-      <article class="glass project soon">
-        <div class="shot" style="cursor:default">🚧 Certificate coming soon</div>
-        <div class="pbody">
-          <h3>SQL</h3>
-          <p>Currently learning. The certificate will be added after completion.</p>
-          <div class="chips"><span class="chip">In progress</span></div>
-        </div>
-      </article>
-
-      <article class="glass project soon">
-        <div class="shot" style="cursor:default">🚧 Certificate coming soon</div>
-        <div class="pbody">
-          <h3>AI-Assisted Coding</h3>
-          <p>Currently learning. The certificate will be added after completion.</p>
-          <div class="chips"><span class="chip">In progress</span></div>
         </div>
       </article>
 
